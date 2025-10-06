@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript tutorial</title>
+</head>
+
+<body>
+    <!-- DOM - DOCUMENT OBJECT MODEL -->
+    <!-- The dom represents the html structure of a webpage as atree of 
+      objects, It allows javascript to interact with and manipulate
+      the webpage -->
+
+    <!-- the styling is for the line of codes that has a heading of 'if else statement'. we are styling
+     the p tag -->
+    <style>
+        .resultGreen {
+            color: green;
+            font-size: 30px;
+            font-weight: bolder;
+        }
+    </style>
+
+    <!-- these tags are made use of in javascript to explain
+     how we can select elements in javascript -->
+    <h1 id="main-title">Welcome to JS</h1>
+    <p class="description">Js is a programming language</p>
+    <p class="description">Js is used to manipulate web page</p>
+   <!-- we didnt give the button a function name -->
+    <button class="change-title">Change title</button>
+    <!-- we gave the button a function name -->
+    <br> <br>
+    <button onclick="chan()" class="chang">ME</button>
+    <script src="index.js"></script>
+
+    <br> <br>
+    <!-- if else statement -->
+    <input type="number" id="ageInput" placeholder="Enter your age..">
+    <button onclick="checkAge()">Check Access</button>
+    <p id="result" class="resultGreen "></p>
+
+</body>
+
+</html>
